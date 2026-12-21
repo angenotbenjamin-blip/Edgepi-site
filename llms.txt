@@ -1,0 +1,43 @@
+# EDGE·PI
+
+> Boîtiers connectés en kit, prêts à brancher : des capteurs, un tableau de bord, des alertes et une IA qui résume les mesures. Pour les professionnels et les particuliers. Le client installe le kit lui-même.
+
+État : projet en préparation. Précommande sans paiement ni engagement ; prix et délai confirmés avant l'expédition, paiement à l'expédition. Les prix sont des prix de lancement prévus, hors livraison.
+
+## Boîtiers pour les professionnels (prix HT)
+- [FroidSûr](https://edgepi.fr/boitiers/froidsur.html) : Relevés HACCP et alerte SMS. Kit 89 € HT, puis 29 € HT par mois.
+- [CompteurSalle](https://edgepi.fr/boitiers/compteursalle.html) : Vos clients en temps réel. Kit 299 € HT, puis 49 € HT par mois.
+- [StockVue](https://edgepi.fr/boitiers/stockvue.html) : L'occupation de vos zones de stockage. Kit 459 € HT, puis 79 € HT par mois.
+- [WattPME](https://edgepi.fr/boitiers/wattpme.html) : L'électricité machine par machine. Kit 179 € HT, puis 49 € HT par mois.
+- [Coffre IA](https://edgepi.fr/boitiers/coffre-ia.html) : Un assistant IA sans cloud. Kit 519 € HT, puis 149 € HT par mois.
+- [VibroSense](https://edgepi.fr/boitiers/vibrosense.html) : Prévenir la casse des machines. Kit 379 € HT, puis 99 € HT par mois.
+- [NivoCuve](https://edgepi.fr/boitiers/nivocuve.html) : Le niveau des cuves à distance. Kit 129 € HT, puis 19 € HT par mois.
+- [ThermoVeille](https://edgepi.fr/boitiers/thermoveille.html) : Les points chauds d'une armoire électrique. Kit 209 € HT, puis 89 € HT par mois.
+- [PeseStock](https://edgepi.fr/boitiers/pesestock.html) : L'étagère qui se commande seule. Kit 249 € HT, puis 59 € HT par mois.
+- [StockScan](https://edgepi.fr/boitiers/stockscan.html) : Inventaire et réappro par scan. Kit 249 € HT, puis 39 € HT par mois.
+- [AirClasse](https://edgepi.fr/boitiers/airclasse.html) : La qualité de l'air dans les salles. Kit 109 € HT, puis 15 € HT par mois.
+- [BorneAvis](https://edgepi.fr/boitiers/borneavis.html) : La satisfaction client à la sortie. Kit 229 € HT, puis 25 € HT par mois.
+- [PrésenceSalle](https://edgepi.fr/boitiers/presencesalle.html) : L'occupation réelle des salles. Kit 69 € HT, puis 29 € HT par mois.
+- [SonoMètre](https://edgepi.fr/boitiers/sonometre.html) : Le niveau sonore sous contrôle. Kit 319 € HT, puis 29 € HT par mois.
+- [BadgePointe](https://edgepi.fr/boitiers/badgepointe.html) : Le pointage par badge. Kit 79 € HT, puis 19 € HT par mois.
+- [TraceFlotte](https://edgepi.fr/boitiers/traceflotte.html) : Localiser engins et remorques. Kit 149 € HT, puis 15 € HT par mois.
+- [DiStock](https://edgepi.fr/boitiers/distock.html) : Le stock tenu à la voix. Kit 179 € HT, puis 29 € HT par mois.
+
+## Boîtiers pour les particuliers (prix TTC)
+- [CaveSûre](https://edgepi.fr/boitiers/cavesure.html) : Votre cave à vin sous surveillance. Kit 69 € TTC, puis 3 € TTC par mois.
+- [GelAlerte](https://edgepi.fr/boitiers/gelalerte.html) : Congélateur et maison secondaire. Kit 69 € TTC, puis 4 € TTC par mois.
+- [StopFuite](https://edgepi.fr/boitiers/stopfuite.html) : Les fuites d'eau détectées tout de suite. Kit 99 € TTC, puis 3 € TTC par mois.
+- [ArrosoMalin](https://edgepi.fr/boitiers/arrosomalin.html) : Le jardin arrosé juste ce qu'il faut. Kit 109 € TTC, puis 3 € TTC par mois.
+- [ConsoMaison](https://edgepi.fr/boitiers/consomaison.html) : Votre électricité au jour le jour. Kit 59 € TTC, puis 3 € TTC par mois.
+- [AirMaison](https://edgepi.fr/boitiers/airmaison.html) : Un air sain à la maison. Kit 89 € TTC, puis 3 € TTC par mois.
+- [CuvePluie](https://edgepi.fr/boitiers/cuvepluie.html) : Le niveau du récupérateur d'eau. Kit 79 € TTC, puis 3 € TTC par mois.
+- [CourrierFlash](https://edgepi.fr/boitiers/courrierflash.html) : Le courrier arrivé, vous le savez. Kit 79 € TTC, puis 2 € TTC par mois.
+- [Poulailler+](https://edgepi.fr/boitiers/poulailler.html) : La porte du poulailler automatique. Kit 119 € TTC, puis 3 € TTC par mois.
+- [SolaireVue](https://edgepi.fr/boitiers/solairevue.html) : Vos panneaux solaires bien suivis. Kit 89 € TTC, puis 3 € TTC par mois.
+- [ColisGarde](https://edgepi.fr/boitiers/colisgarde.html) : Il y a quelque chose dans la boîte ?. Kit 89 € TTC, puis 3 € TTC par mois.
+- [ImpriGarde](https://edgepi.fr/boitiers/imprigarde.html) : Ton impression 3D surveillée. Kit 89 € TTC, puis 3 € TTC par mois.
+
+## Contact
+- Site : https://edgepi.fr/
+- E-mail : contact@enpremierplan.fr
+- Boîtier sur mesure : https://edgepi.fr/#surmesure
