@@ -408,7 +408,7 @@ dialog::backdrop{background:rgba(10,6,20,.6)}
       <label for="fs" id="fsl">Le kit qui vous intéresse<select id="fs" name="interet"></select></label>
       <label for="fx"><span id="fxl">Votre situation, en deux lignes</span><textarea id="fx" name="message" placeholder="Exemple : 3 chambres froides, relevés à la main, peur de la panne le week-end"></textarea></label>
       <input type="checkbox" name="botcheck" id="fbot" tabindex="-1" autocomplete="off" style="display:none">
-      <p class="rgpd" style="font-size:13px;color:#b9b4c9;margin:0">Vos coordonnées servent uniquement à répondre à votre demande et à assurer le suivi de votre précommande. Elles sont conservées 3 ans au plus après notre dernier échange et ne sont ni vendues ni cédées. Vous pouvez y accéder, les corriger ou les faire effacer en écrivant à [EMAIL]. Détails : <a href="confidentialite.html" style="color:#ff5a36">politique de confidentialité</a>.</p>
+      <p class="rgpd" style="font-size:13px;color:#b9b4c9;margin:0">Vos coordonnées servent uniquement à répondre à votre demande et à assurer le suivi de votre précommande. Elles sont conservées 3 ans au plus après notre dernier échange et ne sont ni vendues ni cédées. Vous pouvez y accéder, les corriger ou les faire effacer en écrivant à contact@enpremierplan.fr. Détails : <a href="confidentialite.html" style="color:#ff5a36">politique de confidentialité</a>.</p>
       <button class="btn p" type="submit" id="fb">Précommander sans payer</button>
       <div id="ok" class="ok" hidden></div>
     </form>
@@ -512,7 +512,7 @@ $("f").addEventListener("submit",async e=>{e.preventDefault();const n=$("fn").va
     if(!r.ok||j.success===false)throw 0;
     ok.textContent=`Merci ${n}. Votre ${w} pour ${s} est bien enregistrée. Nous vous recontactons pour confirmer le prix et le délai. Rien à payer d'ici là, aucun engagement.`;
     e.target.reset();setT("resa");
-  }catch(_){ok.textContent="L'envoi n'a pas abouti. Réessayez dans un instant ou écrivez-nous à [EMAIL].";}
+  }catch(_){ok.textContent="L'envoi n'a pas abouti. Réessayez dans un instant ou écrivez-nous à contact@enpremierplan.fr.";}
   finally{fb.disabled=false;}});
 
 const g=document.getElementById("cells");let h="";const full=[0,1,2,3,4,5,8,9,10,11,12,13,14,16,17,18,19,20,21,24,25,26,27,28,29,30,32,33,34,35,36,37,40,41,42,43,44];
