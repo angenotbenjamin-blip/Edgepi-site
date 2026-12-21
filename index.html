@@ -497,19 +497,18 @@ idee:["Votre idée","Exemple : un boîtier qui prévient quand la porte du quai 
 const setT=t=>{const c=TY[t];$("fxl").textContent=c[0];$("fx").placeholder=c[1];$("fb").textContent=c[2];$("fsl").hidden=c[3];document.querySelector(`input[name=type][value=${t}]`).checked=true;};
 document.querySelectorAll("input[name=type]").forEach(r=>r.addEventListener("change",()=>setT(r.value)));
 document.querySelectorAll("[data-t]").forEach(b=>b.addEventListener("click",()=>{setT(b.dataset.t);$("demo").scrollIntoView();$("fn").focus({preventScroll:true});}));
-const FORM_ENDPOINT="https://api.web3forms.com/submit", FORM_KEY="[CLE_WEB3FORMS]";
+const FORM_ENDPOINT="https://formsubmit.co/ajax/contact@enpremierplan.fr";
 $("f").addEventListener("submit",async e=>{e.preventDefault();const n=$("fn").value.trim(),c=$("fm").value.trim();const ok=$("ok");ok.hidden=false;
   if(!n||!c){ok.textContent="Indiquez votre nom et un moyen de vous joindre.";return;}
   if($("fbot").checked)return;
   const t=document.querySelector("input[name=type]:checked").value;
   const s=t==="mesure"?"un boîtier sur mesure":t==="idee"?"votre idée":$("fs").value===""?"un boîtier adapté":P[+$("fs").value][0];
   const w=t==="resa"?"précommande":"demande";
-  if(FORM_KEY.startsWith("[")){ok.textContent=`Merci ${n}. Formulaire pas encore relié : rien n'a été envoyé.`;return;}
   const fb=$("fb");fb.disabled=true;ok.textContent="Envoi en cours…";
   try{const r=await fetch(FORM_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},
-    body:JSON.stringify({access_key:FORM_KEY,subject:`EDGE·PI : ${w} (${s})`,from_name:"Site EDGE·PI",type:t,nom:n,contact:c,kit:s,message:$("fx").value.trim(),botcheck:false})});
+    body:JSON.stringify({_subject:`EDGE·PI : ${w} (${s})`,_template:"table",_captcha:"false",type:t,nom:n,contact:c,kit:s,message:$("fx").value.trim(),botcheck:false})});
     const j=await r.json().catch(()=>({}));
-    if(!r.ok||j.success===false)throw 0;
+    if(!r.ok||j.success===false||j.success==="false")throw 0;
     ok.textContent=`Merci ${n}. Votre ${w} pour ${s} est bien enregistrée. Nous vous recontactons pour confirmer le prix et le délai. Rien à payer d'ici là, aucun engagement.`;
     e.target.reset();setT("resa");
   }catch(_){ok.textContent="L'envoi n'a pas abouti. Réessayez dans un instant ou écrivez-nous à contact@enpremierplan.fr.";}
