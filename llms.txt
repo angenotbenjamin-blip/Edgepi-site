@@ -35,8 +35,11 @@
 - [CourrierFlash](https://edgepi.fr/boitiers/courrierflash.html) : Le courrier arrivé, vous le savez. Kit 79 € TTC, puis 2 € TTC par mois.
 - [Poulailler+](https://edgepi.fr/boitiers/poulailler.html) : La porte du poulailler automatique. Kit 119 € TTC, puis 3 € TTC par mois.
 - [SolaireVue](https://edgepi.fr/boitiers/solairevue.html) : Vos panneaux solaires bien suivis. Kit 89 € TTC, puis 3 € TTC par mois.
-- [ColisGarde](https://edgepi.fr/boitiers/colisgarde.html) : Il y a quelque chose dans la boîte ?. Kit 89 € TTC, puis 3 € TTC par mois.
+- [ColisGarde](https://edgepi.fr/boitiers/colisgarde.html) : Il y a quelque chose dans la boîte ? Kit 89 € TTC, puis 3 € TTC par mois.
 - [ImpriGarde](https://edgepi.fr/boitiers/imprigarde.html) : Ton impression 3D surveillée. Kit 89 € TTC, puis 3 € TTC par mois.
+
+## Guides
+- [Relevé de température des frigos en restaurant : quoi noter, et comment l'automatiser](https://edgepi.fr/guides/releve-temperature-frigo-restaurant.html)
 
 ## Contact
 - Site : https://edgepi.fr/
