@@ -23,6 +23,7 @@
 - [TraceFlotte](https://edgepi.fr/boitiers/traceflotte.html) : Localiser engins et remorques. Kit 149 € HT, puis 15 € HT par mois.
 - [DiStock](https://edgepi.fr/boitiers/distock.html) : Le stock tenu à la voix. Kit 179 € HT, puis 29 € HT par mois.
 - [GaspiPèse](https://edgepi.fr/boitiers/gaspipese.html) : La poubelle qui pèse le gaspillage. Kit 109 € HT, puis 19 € HT par mois.
+- [PiègeVeille](https://edgepi.fr/boitiers/piegeveille.html) : Le piège à souris qui vous prévient. Kit 119 € HT, puis 15 € HT par mois.
 
 ## Boîtiers pour les particuliers (prix TTC)
 - [CaveSûre](https://edgepi.fr/boitiers/cavesure.html) : Votre cave à vin sous surveillance. Kit 69 € TTC, puis 3 € TTC par mois.
