@@ -38,6 +38,7 @@
 - [SolaireVue](https://edgepi.fr/boitiers/solairevue.html) : Vos panneaux solaires bien suivis. Kit 89 € TTC, puis 3 € TTC par mois.
 - [ColisGarde](https://edgepi.fr/boitiers/colisgarde.html) : Il y a quelque chose dans la boîte ? Kit 89 € TTC, puis 3 € TTC par mois.
 - [ImpriGarde](https://edgepi.fr/boitiers/imprigarde.html) : Ton impression 3D surveillée. Kit 89 € TTC, puis 3 € TTC par mois.
+- [LingeFini](https://edgepi.fr/boitiers/lingefini.html) : La machine a fini, vous le savez. Kit 79 € TTC, puis 3 € TTC par mois.
 
 ## Guides
 - [Congélateur en panne pendant les vacances : comment être prévenu, et que faire au retour](https://edgepi.fr/guides/congelateur-panne-vacances.html)
