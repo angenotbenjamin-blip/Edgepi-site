@@ -6,10 +6,10 @@
 
 ## Boîtiers pour les professionnels (prix HT)
 - [FroidSûr](https://edgepi.fr/boitiers/froidsur.html) : Relevés HACCP et alerte SMS. Kit 89 € HT, puis 29 € HT par mois.
-- [CompteurSalle](https://edgepi.fr/boitiers/compteursalle.html) : Vos clients en temps réel. Kit 299 € HT, puis 49 € HT par mois.
-- [StockVue](https://edgepi.fr/boitiers/stockvue.html) : L'occupation de vos zones de stockage. Kit 459 € HT, puis 79 € HT par mois.
+- [CompteurSalle](https://edgepi.fr/boitiers/compteursalle.html) : Vos clients en temps réel. Kit 359 € HT, puis 49 € HT par mois.
+- [StockVue](https://edgepi.fr/boitiers/stockvue.html) : L'occupation de vos zones de stockage. Kit 499 € HT, puis 79 € HT par mois.
 - [WattPME](https://edgepi.fr/boitiers/wattpme.html) : L'électricité machine par machine. Kit 179 € HT, puis 49 € HT par mois.
-- [Coffre IA](https://edgepi.fr/boitiers/coffre-ia.html) : Un assistant IA sans cloud. Kit 519 € HT, puis 149 € HT par mois.
+- [Coffre IA](https://edgepi.fr/boitiers/coffre-ia.html) : Un assistant IA sans cloud. Kit 979 € HT, puis 149 € HT par mois.
 - [VibroSense](https://edgepi.fr/boitiers/vibrosense.html) : Prévenir la casse des machines. Kit 379 € HT, puis 99 € HT par mois.
 - [NivoCuve](https://edgepi.fr/boitiers/nivocuve.html) : Le niveau des cuves à distance. Kit 129 € HT, puis 19 € HT par mois.
 - [ThermoVeille](https://edgepi.fr/boitiers/thermoveille.html) : Les points chauds d'une armoire électrique. Kit 209 € HT, puis 89 € HT par mois.
@@ -21,7 +21,7 @@
 - [SonoMètre](https://edgepi.fr/boitiers/sonometre.html) : Le niveau sonore sous contrôle. Kit 319 € HT, puis 29 € HT par mois.
 - [BadgePointe](https://edgepi.fr/boitiers/badgepointe.html) : Le pointage par badge. Kit 79 € HT, puis 19 € HT par mois.
 - [TraceFlotte](https://edgepi.fr/boitiers/traceflotte.html) : Localiser engins et remorques. Kit 149 € HT, puis 15 € HT par mois.
-- [DiStock](https://edgepi.fr/boitiers/distock.html) : Le stock tenu à la voix. Kit 179 € HT, puis 29 € HT par mois.
+- [DiStock](https://edgepi.fr/boitiers/distock.html) : Le stock tenu à la voix. Kit 219 € HT, puis 29 € HT par mois.
 - [GaspiPèse](https://edgepi.fr/boitiers/gaspipese.html) : La poubelle qui pèse le gaspillage. Kit 109 € HT, puis 19 € HT par mois.
 - [PiègeVeille](https://edgepi.fr/boitiers/piegeveille.html) : Le piège à souris qui vous prévient. Kit 119 € HT, puis 15 € HT par mois.
 
