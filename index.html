@@ -565,14 +565,19 @@ $("f").addEventListener("submit",async e=>{e.preventDefault();const n=$("fn").va
   const s=t==="mesure"?"un boîtier sur mesure":t==="idee"?"votre idée":$("fs").value===""?"un boîtier adapté":P[+$("fs").value][0];
   const w=t==="resa"?"précommande":"demande";
   const fb=$("fb");fb.disabled=true;ok.textContent="Envoi en cours…";
-  try{const r=await fetch(FORM_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},
-    body:JSON.stringify({_subject:`EDGE·PI : ${w} (${s})`,_template:"table",_captcha:"false",type:t,nom:n,contact:c,kit:s,message:$("fx").value.trim(),botcheck:false})});
-    const j=await r.json().catch(()=>({}));
+  const msg=$("fx").value.trim(),sujet=`EDGE·PI : ${w} (${s})`;
+  // Le service d'envoi peut ne jamais répondre : au bout de 25 s, on propose l'e-mail déjà rempli.
+  const stop=new AbortController(),chrono=setTimeout(()=>stop.abort(),25000);
+  try{const r=await fetch(FORM_ENDPOINT,{method:"POST",signal:stop.signal,headers:{"Content-Type":"application/json",Accept:"application/json"},
+    body:JSON.stringify({_subject:sujet,_template:"table",_captcha:"false",type:t,nom:n,contact:c,kit:s,message:msg,botcheck:false})});
+    const j=await r.json();
     if(!r.ok||j.success===false||j.success==="false")throw 0;
     ok.textContent=`Merci ${n}. Votre ${w} pour ${s} est bien enregistrée. Nous vous recontactons pour confirmer le prix et le délai. Rien à payer d'ici là, aucun engagement.`;
     e.target.reset();setT("resa");
-  }catch(_){ok.textContent="L'envoi n'a pas abouti. Réessayez dans un instant ou écrivez-nous à contact@enpremierplan.fr.";}
-  finally{fb.disabled=false;}});
+  }catch(_){const a=document.createElement("a");a.className="btn p";a.style.marginTop="12px";a.textContent="Envoyer par e-mail";
+    a.href=`mailto:contact@enpremierplan.fr?subject=${encodeURIComponent(sujet)}&body=${encodeURIComponent(`Nom et entreprise : ${n}\nContact : ${c}\nDemande : ${w}\nBoîtier : ${s}\n\n${msg}`)}`;
+    ok.replaceChildren("L'envoi n'a pas abouti. Vos informations sont toujours dans le formulaire. Envoyez-les en un clic depuis votre messagerie, l'e-mail est déjà rempli, ou écrivez à contact@enpremierplan.fr.",document.createElement("br"),a);}
+  finally{clearTimeout(chrono);fb.disabled=false;}});
 
 const g=document.getElementById("cells");let h="";const full=[0,1,2,3,4,5,8,9,10,11,12,13,14,16,17,18,19,20,21,24,25,26,27,28,29,30,32,33,34,35,36,37,40,41,42,43,44];
 for(let r=0;r<6;r++)for(let c=0;c<8;c++){const k=r*8+c;const f=full.includes(k);h+=`<rect x="${20+c*24}" y="${14+r*20}" width="20" height="16" rx="3" fill="${f?(k===11||k===27?"#ff5a36":"#8f84c4"):"#2e2650"}"/>`;}
