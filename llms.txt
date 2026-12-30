@@ -42,6 +42,7 @@
 - [OiseauVue](https://edgepi.fr/boitiers/oiseauvue.html) : Les oiseaux de votre mangeoire. Kit 109 € TTC, puis 3 € TTC par mois.
 
 ## Guides
+- [Compter ses clients en temps réel : quatre méthodes et les règles à connaître](https://edgepi.fr/guides/compter-clients-restaurant-magasin.html)
 - [Congélateur en panne pendant les vacances : comment être prévenu, et que faire au retour](https://edgepi.fr/guides/congelateur-panne-vacances.html)
 - [Fuite d'eau sous le lave-linge : la repérer tôt et limiter les dégâts](https://edgepi.fr/guides/fuite-eau-lave-linge.html)
 - [Relevé de température des frigos en restaurant : quoi noter, et comment l'automatiser](https://edgepi.fr/guides/releve-temperature-frigo-restaurant.html)
